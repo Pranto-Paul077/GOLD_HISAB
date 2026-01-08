@@ -1,0 +1,38 @@
+name: gold_hisab
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: "^0.13.1"
+  flutter_lints: ^6.0.0
+
+# The 'flutter' section starts here
+flutter:
+  uses-material-design: true
+
+  # assets:
+  #   - assets/icon/
+
+# The 'flutter' section ENDS here.
+# -----------------------------------------------------------------------
+# The following section must be on the FAR LEFT (No spaces at the start).
+# -----------------------------------------------------------------------
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#E6B800"
+  adaptive_icon_foreground: "assets/icon.png"
