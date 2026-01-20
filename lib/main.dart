@@ -25,9 +25,6 @@ class GoldCalculatorApp extends StatelessWidget {
   }
 }
 
-// ==========================================
-// 1. HOME SCREEN (DASHBOARD)
-// ==========================================
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
@@ -105,9 +102,7 @@ class HomeScreen extends StatelessWidget {
   }
 }
 
-// ==========================================
-// 2. GRAM TO VORI CONVERTER
-// ==========================================
+
 class GramToVoriScreen extends StatefulWidget {
   const GramToVoriScreen({super.key});
 
@@ -201,9 +196,7 @@ class _GramToVoriScreenState extends State<GramToVoriScreen> {
   }
 }
 
-// ==========================================
-// 3. VORI TO GRAM CONVERTER
-// ==========================================
+
 class VoriToGramScreen extends StatefulWidget {
   const VoriToGramScreen({super.key});
 
@@ -273,9 +266,6 @@ class _VoriToGramScreenState extends State<VoriToGramScreen> {
   }
 }
 
-// ==========================================
-// 4. VORI ADDITION / SUBTRACTION
-// ==========================================
 class VoriAddSubtractScreen extends StatefulWidget {
   const VoriAddSubtractScreen({super.key});
 
@@ -307,9 +297,8 @@ class _VoriAddSubtractScreenState extends State<VoriAddSubtractScreen> {
     double g2 = getGram(_v2, _a2, _r2, _p2);
 
     double finalGram = isAddition ? (g1 + g2) : (g1 - g2);
-    if(finalGram < 0) finalGram = 0; // Prevent negative for simplicity
+    if(finalGram < 0) finalGram = 0;
 
-    // Convert back to Vori/Ana/Roti/Point
     double v = finalGram / 11.664;
     int vInt = v.floor();
     double rem = finalGram - (vInt * 11.664);
@@ -412,9 +401,7 @@ class _VoriAddSubtractScreenState extends State<VoriAddSubtractScreen> {
   }
 }
 
-// ==========================================
-// 5. GRAM ADDITION / SUBTRACTION
-// ==========================================
+
 class GramAddSubtractScreen extends StatefulWidget {
   const GramAddSubtractScreen({super.key});
 
